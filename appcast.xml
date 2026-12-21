@@ -3,6 +3,14 @@
   <channel>
     <title>Задачи Outlook</title>
     <item>
+      <title>Версия 2.1.19</title>
+      <pubDate>Mon, 21 Dec 2026 22:14:35 -0000</pubDate>
+      <sparkle:version>2.1.19</sparkle:version>
+      <sparkle:shortVersionString>2.1.19</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/DenisBuhtienko/outlook-tasks-releases/raw/main/OutlookTasks-2.1.19.zip" length="4367871" type="application/octet-stream" sparkle:edSignature="eBTaF5MAf9SQHjoxwUukTFqjXB3pXigS8ovNv5PC2ppXgXuXQR+FOIgWHWRMVL3A0I/nzWL12b2KOpmZpcLTDg=="/>
+    </item>
+    <item>
       <title>Версия 2.1.17</title>
       <pubDate>Mon, 21 Dec 2026 21:27:43 -0000</pubDate>
       <sparkle:version>2.1.17</sparkle:version>
