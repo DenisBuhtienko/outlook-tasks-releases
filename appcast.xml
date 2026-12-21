@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Задачи Outlook</title>
+    <item>
+      <title>Версия 2.1</title>
+      <pubDate>Mon, 21 Dec 2026 12:31:28 -0000</pubDate>
+      <sparkle:version>2.1</sparkle:version>
+      <sparkle:shortVersionString>2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/DenisBuhtienko/outlook-tasks-releases/raw/main/OutlookTasks-2.1.zip" length="4277403" type="application/octet-stream" sparkle:edSignature="RukgFJEhqJmd05BEgpM3PC9xJCOyH/OL3uEDqtkVLKsF8+cbiSjjnkCPJ1t+mxigH6VTP4fBb/tvPL2Q7HxtDA=="/>
+    </item>
+  </channel>
+</rss>
